@@ -1,0 +1,5 @@
+﻿activity,classification,reason
+Reading a certificate export,Passive,Interprets an existing third-party/exported record without sending traffic.
+Reading an archive export,Passive,Interprets an existing archive record without sending traffic.
+Sending a request to a lab HTTP server,Active,Creates a request to the target and observes its response.
+Querying the lab authoritative DNS server directly,Active,Sends a DNS query to the target DNS service.

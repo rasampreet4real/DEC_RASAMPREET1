@@ -1,0 +1,7 @@
+﻿hostname,dns_result_at_T0,exact_http_path,http_status_at_T0,http_observation,source_ids,fact_based_interpretation
+northstar.test,A 10.44.20.10,/,200,HTML landing page,D01; H01,Root name resolved to the recorded address and the exact root request returned an HTML landing page.
+www.northstar.test,CNAME northstar.test,/,301,Location: https://northstar.test/,D02; H02,www is an alias to the root; the recorded www root request redirects to the root HTTPS URL.
+api.northstar.test,A 10.44.20.20,/health,200,JSON health response,D03; H03,Only /health has a recorded 200 JSON response; this does not establish availability of other API routes.
+portal.northstar.test,A 10.44.20.30,/,403,Access refused,D04; H04,The portal root request was refused at T0; this does not establish the result for /login.
+docs.northstar.test,CNAME help.vendor.invalid,/guides,200,Documentation page,D05; H05,The docs alias points to an external provider hostname; the provider is outside approved scope. The recorded docs request returned 200.
+old.northstar.test,NXDOMAIN,,,No HTTP observation supplied,D06,NXDOMAIN was observed at T0; it does not prove permanent nonexistence or authorize testing.

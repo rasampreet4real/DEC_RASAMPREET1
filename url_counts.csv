@@ -1,0 +1,7 @@
+﻿metric,count,meaning
+Raw URL lines,14,U01–U14
+Approved raw lines,11,Exact hostname match against the five approved hosts
+Excluded raw lines,3,"U10, U11, U12"
+Unique approved canonical URLs,9,Fragments removed; exact canonical duplicates merged
+Approved hosts represented in URL export,5,"northstar, www, api, portal, docs"
+Distinct host plus path routes,8,Search query values grouped under one host+path route

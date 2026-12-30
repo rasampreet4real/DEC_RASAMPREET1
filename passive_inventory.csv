@@ -1,0 +1,10 @@
+﻿candidate,record_type,source_ids,scope_decision,reason,availability_from_passive_sources
+northstar.test,literal hostname,CT01; A05,Approved,Exact approved hostname; A05 is a URL whose actual hostname is northstar.test.external.invalid and is not this candidate.,Unknown
+www.northstar.test,literal hostname,CT01,Approved,Exact approved hostname.,Unknown
+api.northstar.test,literal hostname,CT01; CT03,Approved,Case-normalized duplicate API.northstar.test merged; both source IDs retained.,Unknown
+portal.northstar.test,literal hostname,CT02; A01,Approved,Exact approved hostname.,Unknown
+docs.northstar.test,literal hostname,CT02; A02,Approved,Exact approved hostname; archive discovery does not establish authorization or current availability.,Unknown
+*.preview.northstar.test,wildcard pattern,CT02,Pattern only – not a host,Retained as a wildcard pattern; no concrete hostname is inferred from it.,Unknown
+old.northstar.test,literal hostname,CT03; A03,Unapproved,Not in the five-host approved list.,Unknown
+pay.partner.invalid,external hostname,A04,External / out of scope,"Hostname belongs to partner.invalid, not the approved Northstar scope.",Unknown
+northstar.test.external.invalid,external hostname,A05,External / out of scope,Exact URL hostname ends in external.invalid; it is not northstar.test.,Unknown

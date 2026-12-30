@@ -1,0 +1,8 @@
+Subnet method (largest first)
+
+Training: 60 usable hosts requires at least 62 usable addresses. /26 has 64 total addresses and 62 usable; block size = 256 - 192 = 64.
+Staff: 28 usable hosts fits /27 (32 total, 30 usable); next block begins at .64.
+Services: 12 usable hosts fits /28 (16 total, 14 usable); next block begins at .96.
+
+Allocations are nonoverlapping. Remaining unallocated range: 10.44.20.112–10.44.20.255 (inclusive).
+The subnet exercise is independent of the DNS observation addresses, as required.

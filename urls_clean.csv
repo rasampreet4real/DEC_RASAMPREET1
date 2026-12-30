@@ -1,0 +1,10 @@
+﻿canonical_url,all_source_ids,hostname,path,parameter_names,source_type
+https://northstar.test/,U01,northstar.test,/,,page
+https://www.northstar.test/,U02,www.northstar.test,/,,page
+https://portal.northstar.test/login,U03; U04; U13,portal.northstar.test,/login,,page
+https://api.northstar.test/health,U05,api.northstar.test,/health,,page
+https://docs.northstar.test/guides,U06,docs.northstar.test,/guides,,page
+https://northstar.test/search?q=course,U07,northstar.test,/search,q,page
+https://northstar.test/search?q=network,U08,northstar.test,/search,q,page
+https://northstar.test/assets/site.css,U09,northstar.test,/assets/site.css,,asset
+https://api.northstar.test/v1/catalog?page=1,U14,api.northstar.test,/v1/catalog,page,page

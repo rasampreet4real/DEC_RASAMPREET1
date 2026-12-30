@@ -1,0 +1,9 @@
+﻿host,route,input_names,observed_dns_relationship,exact_http_evidence,source_ids,availability_state,review_priority,notes
+northstar.test,/,,A 10.44.20.10,200; HTML landing page,D01; H01; U01,Observed at T0,Low,Root application entry point.
+www.northstar.test,/,,CNAME northstar.test,301; Location https://northstar.test/,D02; H02; U02,Redirect observed at T0,Low,Keep www and root as distinct host records; redirect relationship documented.
+portal.northstar.test,/login,,A 10.44.20.30,No direct HTTP observation for /login; portal / returned 403 only.,D04; H04; A01; U03; U04; U13,Unverified for /login,High,Login route is exposed in archive/URL evidence; root 403 cannot be applied to /login.
+api.northstar.test,/health,,A 10.44.20.20,200; JSON health response,D03; H03; U05,Observed at T0,Medium,Evidence applies only to /health.
+api.northstar.test,/v1/catalog,page,A 10.44.20.20,No direct HTTP observation supplied.,D03; U14,Unverified,High,Query input page is present; route availability and behavior are unknown.
+docs.northstar.test,/guides,,CNAME help.vendor.invalid,200; documentation page,D05; H05; A02; U06,Observed at T0,Medium,External provider alias is outside approved scope; do not add provider hostname as an approved target.
+northstar.test,/search,q,A 10.44.20.10,No direct HTTP observation supplied.,D01; U07; U08,Unverified,High,"Two preserved query values (course, network) share one host+path route."
+northstar.test,/assets/site.css,,A 10.44.20.10,No direct HTTP observation supplied.,D01; U09,Unverified,Low,Static asset; label separately from application routes.

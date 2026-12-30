@@ -1,0 +1,4 @@
+﻿source_id,raw_url,reason
+U10,https://old.northstar.test/legacy,Hostname old.northstar.test is not in the approved five-host scope.
+U11,https://pay.partner.invalid/checkout,External hostname pay.partner.invalid is outside approved scope.
+U12,https://northstar.test.external.invalid/login,"Exact hostname is northstar.test.external.invalid, not northstar.test; suffix lookalike is out of scope."

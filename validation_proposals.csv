@@ -1,0 +1,3 @@
+﻿type,approved_hostname,evidence_to_collect,exact_path,scope_boundary,execution_status
+DNS,api.northstar.test,"Record the authoritative A/CNAME answer, TTL, and observation timestamp for this exact approved name.",Not applicable,Query only api.northstar.test; do not enumerate other names or follow unrelated targets.,Proposed only – not executed
+HTTP,portal.northstar.test,"Record response status, Location header if present, and content type for the exact route.",/login,Send one authorized request only to https://portal.northstar.test/login; do not infer from the root / response or crawl linked routes.,Proposed only – not executed
